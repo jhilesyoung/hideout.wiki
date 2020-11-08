@@ -22,8 +22,8 @@ updated_at|datetime|not null
 ------------|----------|-------
 id|integer| primary key
 title|string|not null, unique
-channel_id|integer|not null, indexed, unique
-category_id|integer|not null, indexed, unique
+channel_id|integer|not null, unique
+category_id|integer|not null, unique
 author_id|string|not null, indexed, unique
 created_at|datetime|not null
 updated_at|datetime|not null
