@@ -1,6 +1,8 @@
 # MVP List
 ***
 
+hideout, a Discord clone, is an online-chat application that allows users to privately share media, chat in groups, and create their own channels on certain topics in real-time. 
+
 ### 1. Hosting on Heroku (TBD)
 ### 2. New account creation, login, and guest/demo login (11/16/2020, 2 days)
 * Users can sign up, sign in, log out
