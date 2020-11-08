@@ -2,16 +2,16 @@
 ***
 
 ### 1. Hosting on Heroku (TBD)
-### 2. New account creation, login, and guest/demo login (TBD, 2 days)
+### 2. New account creation, login, and guest/demo login (11/16/2020, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (TBD)
-### 3. Servers (TBD)
+* Users can't use certain features without logging in
+### 3. Servers (11/18/2020, 2 days)
 * Logged in users can create servers
-### 4. Channels in Servers (TBD)
+### 4. Channels in Servers (11/20/2020, 2 days)
 * Logged in users can create and title channels within servers
-### 5. Live Chat (TBD)
+### 5. Live Chat (11/24/2020, 1 day)
 * Users can chat in real-time within each server
-### 6. Direct Messaging via Private Servers (TBD)
+### 6. Direct Messaging via Private Servers (11/26/2020, 2 days)
 * Users can search and live chat to other servers(Group chat?)
-### 7. Production README (TBD)
+### 7. Production README (11/28/2020, 1 day)
