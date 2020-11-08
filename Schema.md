@@ -21,6 +21,7 @@ updated_at|datetime|not null
 |column name| data type|details
 ------------|----------|-------
 id|integer| primary key
+title|string|not null, unique
 channel_id|integer|not null, indexed, unique
 category_id|integer|not null, indexed, unique
 author_id|string|not null, indexed, unique
