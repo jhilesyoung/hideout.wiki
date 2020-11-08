@@ -27,8 +27,8 @@ author_id|string|not null, indexed, unique
 created_at|datetime|not null
 updated_at|datetime|not null
 
-`channel_id` references `channels`
-`author_id` references `users`
+* `channel_id` references `channels`
+* `author_id` references `users`
 
 
 ## `channels`
@@ -42,5 +42,5 @@ author_id|string|not null, indexed, unique
 created_at|datetime|not null
 updated_at|datetime|not null
 
-`server_id` references `servers`
-`author_id` references `users`
+* `server_id` references `servers`
+* `author_id` references `users`
