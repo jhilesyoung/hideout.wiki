@@ -7,6 +7,6 @@ Welcome to the hideout wiki!
 
 * [MVP List](https://github.com/jhilesyoung/hideout/wiki/MVP-List)
 * [Schema](https://github.com/jhilesyoung/hideout/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/jhilesyoung/hideout/wiki/Sample-State)
 * Frontend routes and components
 * Backend routes
