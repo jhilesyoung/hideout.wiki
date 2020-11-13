@@ -32,13 +32,13 @@
             1: {
                 id: 1
                 title: "Scuba Diving Memes"
-                author_id: 1
+                authorId: 1
             },
 
             2: {
                 id: 2
                 title: "Happy Hour Meetups"
-                author_id: 2
+                authorId: 2
             }
         },
 
@@ -46,29 +46,29 @@
             1: {
                 id: 1
                 title: "Diving in the Atlantic VS the Pacific"
-                author_id: 1
-                server_id: 1
+                authorId: 1
+                serverId: 1
             },
 
             2: {
                 id: 2
                 title: "I knew I loved to dive when..."
-                author_id: 2
-                server_id: 1
+                authorId: 2
+                serverId: 1
             },
 
             3: {
                 id: 3
                 title: "Best bars with an ocean view"
-                author_id: 3
-                server_id: 1
+                authorId: 3
+                serverId: 1
             },
 
             4: {
                 id: 4
                 title: "Rules for newcomers"
-                author_id: 3
-                server_id: 2
+                authorId: 3
+                serverId: 2
             },
         },
 
@@ -76,15 +76,15 @@
             1: {
                 id: 1
                 content: "Kinda off-topic, but I swam with a stingray today"
-                server_id: 1
-                author_id: 2
+                serverId: 1
+                authorId: 2
             },
 
             2: {
                 id: 2
                 content: "Just got off work, what's the best place for a Wednesday night?"
-                server_id: 2
-                author_id: 3
+                serverId: 2
+                authorId: 3
             }
         },
 
@@ -92,17 +92,17 @@
             1: {
                 id: 1
                 content: "your memes are so hilarious, I even show my parents sometimes lol"
-                author_id: 2
-                receiver_id: 1
-                server_id: 1
+                authorId: 2
+                receiverId: 1
+                serverId: 1
             },
 
             2: {
                 id: 2
                 content: "had the best time at Rockin Away last night, we should totally go every Wednesday!"
-                author_id: 3
-                receiver_id: 2
-                server_id: 2
+                authorId: 3
+                receiverId: 2
+                serverId: 2
             }
         },
     },
