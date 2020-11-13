@@ -10,22 +10,22 @@
 * `DELETE /api/session/` `SessionsController#Destroy`
 > 
 **`Servers`**
-* `GET /api/channels/server_id` `ServersController#Show`
-* `CREATE /api/channels/server_id` `ServersController#Create`
-* `PATCH /api/channels/server_id` `ServersController#Update`
-* `DELETE /api/channels/server_id` `ServersController#Destroy`
+* `GET /api/channels/:server_id` `ServersController#Show`
+* `CREATE /api/channels/:server_id` `ServersController#Create`
+* `PATCH /api/channels/:server_id` `ServersController#Update`
+* `DELETE /api/channels/:server_id` `ServersController#Destroy`
 >
 **`Channels`**
-* `GET /api/channels/server_id/channel_id` `ChannelsController#Show`
-* `CREATE /api/channels/server_id/channel_id` `ChannelsController#Create`
-* `PATCH /api/channels/server_id/channel_id` `ChannelsController#Update`
-* `DELETE /api/channels/server_id/channel_id` `ChannelsController#Destroy`
+* `GET /api/channels/:server_id/:channel_id` `ChannelsController#Show`
+* `CREATE /api/channels/:server_id/:channel_id` `ChannelsController#Create`
+* `PATCH /api/channels/:server_id/:channel_id` `ChannelsController#Update`
+* `DELETE /api/channels/:server_id/:channel_id` `ChannelsController#Destroy`
 >
 **`Messages`**
-* `GET /api/channels/@me/message_id` `MessagesController#Show`
-* `CREATE /api/channels/@me/message_id` `MessagesController#Create`
-* `PATCH /api/channels/@me/message_id` `MessagesController#Update`
-* `DELETE /api/channels/@me/message_id` `MessagesController#Destroy`
+* `GET /api/channels/@me/:message_id` `MessagesController#Show`
+* `CREATE /api/channels/@me/:message_id` `MessagesController#Create`
+* `PATCH /api/channels/@me/:message_id` `MessagesController#Update`
+* `DELETE /api/channels/@me/:message_id` `MessagesController#Destroy`
 
 
 
