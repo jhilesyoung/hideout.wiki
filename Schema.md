@@ -22,13 +22,11 @@ updated_at|datetime|not null
 ------------|----------|-------
 id|integer| primary key
 title|string|not null, unique
-channel_id|integer|not null, unique
 category_id|integer|not null, unique
 author_id|string|not null, indexed, unique
 created_at|datetime|not null
 updated_at|datetime|not null
 
-* `channel_id` references `channels`
 * `author_id` references `users`
 
 
@@ -45,3 +43,19 @@ updated_at|datetime|not null
 
 * `server_id` references `servers`
 * `author_id` references `users`
+
+## `channelMessages`
+
+|column name| data type|details
+------------|----------|-------
+id|integer| primary key
+server_id|string|not null
+author_id|string|not null, indexed, unique
+created_at|datetime|not null
+updated_at|datetime|not null
+
+* `server_id` references `servers`
+* `author_id` references `users`
+
+
+
