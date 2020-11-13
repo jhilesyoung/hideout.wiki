@@ -10,13 +10,15 @@ hideout, a Discord clone, is an online-chat application that allows users to pri
 * Users can't use certain features without logging in
 ### 3. Servers (2 days)
 * Logged in users can create servers.
+* Logged in users can update and delete servers
 * Users can title and add a photo for their server.
 ### 4. Channels in Servers (2 days)
 * Logged in users can create and title channels within servers.
 * Logged in users can choose whether their channel is video or text.
-### 5. Live Chat (1 day)
+### 5. Live Chat (2 days)
 * Users can chat in real-time within each channel.
 * Users can react and reply to other messages.
 ### 6. Direct Messaging via Private Servers (2 days)
-* Users can search and live chat to other servers(Group chat?)
+* Users can search members in the server and privately message them.
+* Users can add multiple members to a private group chat.
 ### 7. Production README (1 day)
