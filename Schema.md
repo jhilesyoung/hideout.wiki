@@ -23,11 +23,12 @@ updated_at|datetime|not null
 id|integer| primary key
 title|string|not null, unique
 category_id|integer|not null, unique
-author_id|string|not null, indexed, unique
+channel_id|string|not null, indexed, unique
 created_at|datetime|not null
 updated_at|datetime|not null
 
 * `author_id` references `users`
+* `channel_id` references `channels`
 
 
 ## `channels`
